@@ -98,3 +98,30 @@ Then run the following commands:
 systemctl daemon-reload
 systemctl restart wazo-setupd
 ```
+
+## wazo-webhookd
+
+_This step is needed if HTTP subscriptions call URLs that the Wazo engine can only reach through the
+proxy._
+
+Add a file `/etc/systemd/system/wazo-webhookd.service.d/proxy.conf`:
+
+```ini
+[Service]
+# replace proxy.example.com with your proxy host and 8000 with your proxy port
+Environment=HTTP_PROXY=http://proxy.example.com:8000
+Environment=HTTPS_PROXY=https://proxy.example.com:8000
+Environment=NO_PROXY=localhost,127.0.0.1,127.0.1.1
+```
+
+Then run the following commands:
+
+```shell
+systemctl daemon-reload
+systemctl restart wazo-webhookd
+```
+
+wazo-webhookd refuses to call a user subscription URL whose host resolves to an address that is not
+public (loopback, private, link-local, ...). Through a proxy, the proxy resolves the host again and
+opens the connection itself, so wazo-webhookd cannot guarantee which address is reached. The proxy
+must refuse non-public destinations itself: see your proxy's documentation to deny them.
