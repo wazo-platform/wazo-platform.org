@@ -22,6 +22,45 @@ are:
 - http subscriptions
 - mobile subscriptions
 
+## HTTP Subscriptions
+
+An HTTP subscription calls a URL when one of its events occurs. For the URL and body templates, see
+[the webhookd API documentation](/uc-doc/api_sdk/rest_api/webhookd).
+
+### Callbacks to non-public addresses
+
+wazo-webhookd does not call a host that resolves to an address that is not public (loopback,
+private, link-local, shared carrier, ...) or that belongs to the stack itself, whoever owns the
+subscription. This keeps subscriptions from reaching the stack's own services, the cloud metadata
+endpoint or the local network. The stack's own public addresses are refused because a call to them
+stays on the host, where a firewall in front of the stack does not apply. The check applies to each
+redirect and to the address the connection is opened to; a refused call is recorded as an error in
+the subscription logs.
+
+To let subscriptions reach some hosts of your network, list them in a file in
+`/etc/wazo-webhookd/conf.d/`, for example `/etc/wazo-webhookd/conf.d/50-allowed-hosts.yml`:
+
+```yaml
+http_callback_allowed_hosts:
+  - 10.20.0.5
+  - 10.20.0.0/24
+  - crm.example.internal
+```
+
+- An IP address allows that address only, a CIDR range every address it contains, the stack's own
+  included.
+- A host name must match exactly (no wildcard). It is trusted whatever it resolves to, so only list
+  names whose DNS you control.
+- The list applies to the whole stack: every tenant's subscriptions can reach the listed hosts.
+
+Then restart the service:
+
+```shell
+systemctl restart wazo-webhookd
+```
+
+When wazo-webhookd goes through a proxy, see [the proxy page](/uc-doc/system/proxy#wazo-webhookd).
+
 ## Mobile Subscriptions
 
 As well as supporting configuration of custom behaviors through HTTP subscriptions and custom Python
