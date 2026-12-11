@@ -3,6 +3,8 @@ title: Upgrade notes
 sidebar_position: 1
 ---
 
+## 26.12 {#26-12}
+
 ## 26.11 {#26-11}
 
 - The deprecated `subscribe_to_event_names` and `unsubscribe_from_event_names` methods of the
