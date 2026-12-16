@@ -11,10 +11,10 @@ example. So what was done before by `xivo_fetchfw` is now partially integrated i
 plugin.
 
 One important particularity of this system is that each plugin is isolated from the others. Besides,
-and unlike the old provisioning server, the plugins doesn't share a common directory like
-`/tftpboot`. This way, there's never a conflict between the files used by the different plugins, and
-this make it easy to have for example a xivo-aastra-3.2.0.1011 and a xivo-aastra-2.6.0.2019 plugin
-on the same server.
+and unlike the old provisioning server, the plugins don't share a common directory like `/tftpboot`.
+This way, there's never a conflict between the files used by the different plugins, and this makes
+it easy to have for example a xivo-aastra-3.2.0.1011 and a xivo-aastra-2.6.0.2019 plugin on the same
+server.
 
 This means that with provd, you can have at the same time and on the same network, for example, two
 Aastra 6730i, one using the 2.6.0.2019 firmware and another using the 3.2.0.1011 firmware, and this
@@ -78,8 +78,9 @@ flow](/images/blog/provd/provd-http-request-flow_m.jpg 'Example HTTP request flo
 7.  Finally, the handler chosen at 6 answer the request. In this case, the xivo-aastra-2.6.0.2019
     plugin will return the content of its var/tftpboot/aastra.cfg file.
 
-Now, you might be wondering how this work when an unknown device make a request to the provisioning
-server. By default, at step 4, if no device can be found in the database, a new one is added.
+Now, you might be wondering how this works when an unknown device makes a request to the
+provisioning server. By default, at step 4, if no device can be found in the database, a new one is
+added.
 
 Then, at step 5, if a device has no plugin associated to it, an automatic device association process
 occurs. Also at this step, a device with no config associated to it can have a default config
@@ -87,10 +88,10 @@ associated to it. So, at the end of step 5, we then have a device with a default
 associated plugin although the device was not known from the provisioning server when the request
 was received.
 
-So this is what conclude our brief introduction to the plugin model of the new provisioning server.
-If you are interested into digging into the details, you might want to start by looking at the
-provd/devices/ident.py python source file (this make me thing I should rename this file) and the
-various `*.py.conf.*` configuration file.
+So this is what concludes our brief introduction to the plugin model of the new provisioning server.
+If you are interested in digging into the details, you might want to start by looking at the
+provd/devices/ident.py python source file (this makes me think I should rename this file) and the
+various `*.py.conf.*` configuration files.
 
 Note that to keep this text at the introduction level, some things stated here have been slightly
 simplified and are not 100% exact.

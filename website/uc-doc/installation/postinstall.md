@@ -10,8 +10,8 @@ Please note that these changes are optional.
 When you call internally another phone of the system you would like your phone to display the name
 of the called person (instead of the dialed number only).
 
-To achieve this you must enable the `trust_id_inbound` option of you SIP endpoint. This can be
-achived on all endpoints on a tenant by modifying the `global` SIP template for that tenant:
+To achieve this you must enable the `trust_id_inbound` option of your SIP endpoint. This can be
+achieved on all endpoints on a tenant by modifying the `global` SIP template for that tenant:
 
 - `PUT /endpoints/sip/templates/<global_template_uuid>`
 

@@ -110,7 +110,7 @@ When an error occurs during a HTTP request on a REST API, the error returned mus
     "message": "No such user ID: 'abcdefg-1234'",  # this should be human-readable
     "resource": "user",  # this helps abstracting the client-side logic, giving back the context of the request
     "resource_id": "abcdefg-1234",  # idem. This field is optional. The value may be a dictionary.
-    "timestamp": 1500908147.0837858,  # the timestamp when the error occured
+    "timestamp": 1500908147.0837858,  # the timestamp when the error occurred
     "details": {
         # as many details as we want about this error, usually what field is invalid and why
     }

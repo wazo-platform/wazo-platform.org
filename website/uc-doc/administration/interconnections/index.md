@@ -157,7 +157,7 @@ sip set debug on
 ## Caller ID
 
 When setting up an interconnection with the public network or another PBX, it is possible to set a
-caller ID in different places. Each way to configure a caller ID has it's own use case.
+caller ID in different places. Each way to configure a caller ID has its own use case.
 
 The format for a caller ID is the following `"My Name" <9999>` If you don't set the number part of
 the caller ID, the dialplan's number will be used instead. This might not be a good option in most
@@ -166,16 +166,16 @@ cases.
 ## Outgoing call caller ID
 
 When you create an outgoing call, it's possible to set the `internal_caller_id`. When this option is
-activated, the caller's caller ID will be forwarded to the trunk. This option is use full when the
-other side of the trunk can reach the user with it's caller ID number.
+activated, the caller's caller ID will be forwarded to the trunk. This option is useful when the
+other side of the trunk can reach the user with its caller ID number.
 
 When the caller's caller ID is not usable to the called party, the outgoing call's caller id can be
-fixed to a given value that is more use full to the outside world. Giving the public number here
-might be a good idea.
+fixed to a given value that is more useful to the outside world. Giving the public number here might
+be a good idea.
 
 `PUT /outcalls/{outcall_id}/extensions/{extension_id} {"caller_id": ""XIVO" <555>"}`
 
-A user can also have a forced caller ID for outgoing calls. This can be use full for someone who has
+A user can also have a forced caller ID for outgoing calls. This can be useful for someone who has
 his own public number. This option can be set by user. The `outgoing_caller_id` option must be set
 to the caller ID. The user can also set his `outgoing_caller_id` to `anonymous`.
 

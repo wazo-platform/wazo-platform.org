@@ -10,7 +10,7 @@ Purpose: Authenticate a user created by wazo-auth. These users do not map to tel
 moment.
 
 Note that email addresses and usernames are interchangeable: a user can login with a username /
-password credential or with a email / password credential. As a consequence, a username or an email
+password credential or with an email / password credential. As a consequence, a username or an email
 must be unique among all usernames and emails, in order for wazo-auth to identify a user uniquely.
 Furthermore, usernames and emails are case-insensitive. This makes it impossible to have a user A
 with username `bob@example.com` and a user B with an email address `Bob@example.com`. In case of
@@ -24,7 +24,7 @@ Purpose: Authenticate with an LDAP user. In this case, the LDAP server is used t
 wazo-auth is used to identify. This means that an LDAP user must match a user present in wazo-auth.
 
 Note that email addresses and usernames are interchangeable: a user can login with a username /
-password credential or with a email / password credential. As a consequence, a username or an email
+password credential or with an email / password credential. As a consequence, a username or an email
 must be unique among all usernames and emails, in order for wazo-auth to identify a user uniquely.
 In case of conflict, the first wazo-auth user with a matching email address will be logged in.
 

@@ -10,7 +10,7 @@ Wazo API), having the following features/properties:
 - Credentials for API usage
 - One or more lines (including extensions and SIP endpoints) created
 - One or more created DID numbers that allow(s) receiving calls
-- Member of a ring groups
+- Member of a ring group
 - …
 
 Want more information about the user's API, consult the

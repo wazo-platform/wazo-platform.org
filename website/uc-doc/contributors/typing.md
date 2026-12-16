@@ -358,7 +358,7 @@ Protocols offer an alternative to abstract base classes (ABCs), which are classe
 of methods and attributes that must be implemented by any class that inherits from them.
 
 By using protocols defined with the `Protocol` base class instead, type checkers will not rely on
-inheritance hieararchies to validate type consistency, but on the statically inferrable
+inheritance hierarchies to validate type consistency, but on the statically inferrable
 structure(methods and attributes) of the objects being passed through Protocol-typed variables.
 
 ### Built-in types {#built-in-types}

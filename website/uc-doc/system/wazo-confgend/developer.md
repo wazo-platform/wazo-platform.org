@@ -12,7 +12,7 @@ wazo-confgend requires an entry point in the plugin's _setup.py_.
 
 ## Drivers
 
-Driver plugin are classes that are used to generate the content of a configuration file.
+Driver plugins are classes that are used to generate the content of a configuration file.
 
 The implementation of a plugin should have the following properties.
 

@@ -42,7 +42,7 @@ blocklisted by users, using the endpoints
 ## Configurations affecting blocklist screening
 
 Blocklist call screening relies on matching the Caller ID number of an incoming call with numbers in
-users blocklists. Numbers specified in user blocklists are restricted to
+users' blocklists. Numbers specified in user blocklists are restricted to
 ["E.164" format](https://en.wikipedia.org/wiki/E.164) with the international prefix `+`, also known
 as +E.164, e.g. `+33639981234` for a french mobile number. During blocklist screening, incoming
 Caller ID numbers must be interpreted and normalized into this format in order to perform a lookup

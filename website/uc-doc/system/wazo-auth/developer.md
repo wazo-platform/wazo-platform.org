@@ -74,10 +74,10 @@ The restful class should do the following:
 - POST: This is where the plugin should setup any information with the external service and usually
   return a validation code and a validation URL to the user.
 - GET: After activating the external authentication, following the POST. The GET can be used to
-  retrieve credentials granting access to certain resource of the external service.
+  retrieve credentials granting access to certain resources of the external service.
 - DELETE: Should remove the stored data from wazo-auth
 - PUT: (optional) Could be implemented to modify the scope of the generated credentials if the
-  external service allow that kind of modification.
+  external service allows that kind of modification.
 
 #### OAuth2 helpers
 

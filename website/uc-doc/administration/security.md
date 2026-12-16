@@ -88,7 +88,7 @@ See the list of network ports that are listening to `[0.0.0.0]` in the
 
 ## Limiting who can connect to Asterisk via IP addresses access control lists (ACLs)
 
-As an additionnal security layer, you can also use ACLs on your trunk SIP templates and on your
+As an additional security layer, you can also use ACLs on your trunk SIP templates and on your
 endpoint SIP templates.
 
 ### Keywords

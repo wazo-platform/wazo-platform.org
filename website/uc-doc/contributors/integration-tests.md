@@ -10,7 +10,7 @@ The integration tests rely directly on [`docker`](https://docs.docker.com/) and
 [`docker compose`](https://docs.docker.com/compose/)
 
 Additional python dependencies (including test runners, frameworks and any tool and library used by
-the tests) are made available in a pip `integration_tests/test-requirements.txt` file, to be be
+the tests) are made available in a pip `integration_tests/test-requirements.txt` file, to be
 installed into a virtual environment.
 
 ## Structure
@@ -86,7 +86,7 @@ codebase can be built using the dockerfile available in the `integration_tests/d
 
 Current conventions prescribe the pattern `Dockerfile-<service>` for the name of the dockerfiles,
 where `<service>` might be a short name descriptive of the purpose of the image (e.g.
-`Dockerfile-confgend` for a image for the confgend codebase).
+`Dockerfile-confgend` for an image for the confgend codebase).
 
 `make` targets should be defined in the `integration_tests/Makefile` to encapsulate the recipe for
 building each image required for the tests. Those targets should be referenced as pre-requirements

@@ -2,7 +2,7 @@
 title: Nginx
 ---
 
-Wazo use nginx as a web server and reverse proxy.
+Wazo uses nginx as a web server and reverse proxy.
 
 It listens on two entry points:
 

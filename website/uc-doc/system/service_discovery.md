@@ -39,5 +39,5 @@ With this configuration, when a daemon is started, it registers itself on the co
 node.
 
 [Consul template](https://github.com/hashicorp/consul-template) may be used to generate the
-configuration files for each daemons that requires the availability of another service. Consul
+configuration files for each daemon that requires the availability of another service. Consul
 template can also be used to reload the appropriate service.

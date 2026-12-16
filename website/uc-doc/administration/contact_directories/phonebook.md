@@ -47,7 +47,7 @@ curl -XPOST -H "Wazo-Tenant: $tenant_uuid" -H "X-Auth-Token: $auth_token" https:
 }'
 ```
 
-A succesful outcome would result in a response similar to this:
+A successful outcome would result in a response similar to this:
 
 ```
 HTTP/1.1 201 OK
@@ -251,8 +251,8 @@ and would normally result in a json response similar to the following:
 }
 ```
 
-Using the uuid of the relevant phonebook souce, here `3e9e087c-8956-44a5-a532-64bef499c39c`,
-fetching the contacts of that souce would look like
+Using the uuid of the relevant phonebook source, here `3e9e087c-8956-44a5-a532-64bef499c39c`,
+fetching the contacts of that source would look like
 
 ```bash
 curl -H "Wazo-Tenant: $tenant_uuid" -H "X-Auth-Token: $auth_token" https://my-stack-host/api/dird/0.1/backends/phonebook/sources/3e9e087c-8956-44a5-a532-64bef499c39c/contacts

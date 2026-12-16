@@ -22,7 +22,7 @@ provide functionalities such as
 - **directory source**: an internal (part of the wazo stack) or external(third-party software
   deployed separately from the wazo platform) provider of contact information, which can be made
   available to wazo users through the wazo-dird component of the wazo platform; alias **directory
-  backend**, shorterned form **source** or **backend**
+  backend**, shortened form **source** or **backend**
 - **contact**: a record of an entity(individual person, organization, service, object) that users
   which to account for in their directories, and which are usually addressable and reachable through
   different methods of communication, including telephony and email. Alias **contact entry**.
@@ -33,7 +33,7 @@ provide functionalities such as
   attribute**.
 - **caller id**: caller identification information, includes a "caller name" and a "caller number",
   often represented in the format `"Caller Name" <caller number>`, can be carried in an incoming
-  call by the calling party and can be overriden/completed by the wazo system using directory
+  call by the calling party and can be overridden/completed by the wazo system using directory
   information(see [**reverse lookup**](#reverse-lookups) section). Alias **caller identification
   information**. See also [Caller ID](/uc-doc/administration/callerid).
 
@@ -80,7 +80,7 @@ for examples and details of each backend endpoint.
 ### Common configuration options
 
 All directory source backends require some common configuration options. The desirable values for
-those options might depend on the specifics of a backend to be configured. As such some tweakings
+those options might depend on the specifics of a backend to be configured. As such some tweaks
 specific to each wazo platform deployment may be required.
 
 - **name**: a name given to that directory source, for purpose of administration. Should be unique
@@ -100,7 +100,7 @@ specific to each wazo platform deployment may be required.
   directory source into a more convenient format to present to the wazo system users. This option is
   also used to affect the result of reverse lookups(see [reverse lookup](#reverse-lookups)).
 
-As a represensative example, the default configuration for the internal wazo directory source looks
+As a representative example, the default configuration for the internal wazo directory source looks
 like such:
 
 ```json
@@ -221,7 +221,7 @@ configuration of a profile looks like the following:
 }
 ```
 
-Notice the three sections under `"services"` refering to the three optional functionalities each
+Notice the three sections under `"services"` referring to the three optional functionalities each
 source may support, `"favorites"`, `"lookup"`, `"reverse"`. For a source that supports all three
 functionalities, the new configuration would see the `uuid` of that source added to the `sources`
 attribute of those three sections, e.g.:
@@ -285,7 +285,7 @@ directory sources available to the user being called.
 For example, if the calling party is a family member of the user, which the user has registered into
 their personal directory, and the calling party operator is not providing a relevant caller name in
 the caller id information, then a reverse lookup will automatically be triggered, which should
-result in the user's personal contact entry being matched by correspondance with the calling party's
+result in the user's personal contact entry being matched by correspondence with the calling party's
 number, and the name configured by the user in their personal entry for that contact will be used as
 the display name for the caller.
 
@@ -299,7 +299,7 @@ Reverse lookups are handled automatically internally by the wazo platform, throu
 endpoint `/directories/reverse/<profile>/<user_uuid>`(where `<profile>` will generally be `default`
 and `<user_uuid>` will be the uuid of the user receiving the call).
 
-As mentionned above, two of the general source configuration options are relevant to enable reverse
+As mentioned above, two of the general source configuration options are relevant to enable reverse
 lookups on a directory source:
 
 - **first_matched_columns** must include all the source contact attributes which may identify a

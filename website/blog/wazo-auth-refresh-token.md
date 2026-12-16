@@ -126,7 +126,7 @@ generated access token are the same.
 # The Next Steps
 
 The natural following steps for the authentication server will be the addition
-of an an OAuth2 interface and to be able to limit the scope of a refresh token
+of an OAuth2 interface and to be able to limit the scope of a refresh token
 such that all created access tokens are limited to a set of features that were
 known to the user when creating the refresh token.
 

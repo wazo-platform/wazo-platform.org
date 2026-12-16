@@ -2,8 +2,8 @@
 title: Graphics
 ---
 
-There are graphics, locate to `/var/cache/munin/www/localdomain/localhost.localdomain/`, that give a
-historical overview of a Wazo system's activity based on snapshots recorded every 5 minutes.
+There are graphics, located in `/var/cache/munin/www/localdomain/localhost.localdomain/`, that give
+a historical overview of a Wazo system's activity based on snapshots recorded every 5 minutes.
 Graphics are available for the following resources :
 
 - `cpu-*.png`

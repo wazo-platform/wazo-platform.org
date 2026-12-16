@@ -200,7 +200,7 @@ for more information.
 ## 25.03 {#25-03}
 
 - The configuration section names in the confbridge configuration file have been changed to use the
-  prefix `wazo_` instead of `xivo_`. If you manually modified these configuration section in
+  prefix `wazo_` instead of `xivo_`. If you manually modified these configuration sections in
   `/etc/asterisk/confbridge.d/*.conf` you MUST use the new names.
 - The following channel variables have been renamed. If you used them in a subroutine you MUST use
   the new name to maintain a working dialplan in the future. The old names have been kept for
@@ -609,7 +609,7 @@ for more information.
   - Remove `/usr/share/wazo-upgrade/pre-start.d/upgrade-dahdi-linux-modules.sh`
 
 - `wazo-auth` usernames and e-mail addresses are now case insensitive. If any duplicate is found
-  during the upgrade, they will be prefixed by `duplicateXX`, where `XX` is the occurence number.
+  during the upgrade, they will be prefixed by `duplicateXX`, where `XX` is the occurrence number.
 
 Consult the
 [23.02 Tickets](https://wazo-dev.atlassian.net/issues/?jql=project%3DWAZO%20AND%20fixVersion%3D23.02)

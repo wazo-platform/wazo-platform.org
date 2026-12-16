@@ -29,7 +29,7 @@ Here is a short review of the Wazo Platform 23.13 release.
 
 ## Ongoing Features
 
-- **Multi Tenancy**: We are making tenant removal cleaner by removing associated ressources
+- **Multi Tenancy**: We are making tenant removal cleaner by removing associated resources
 
 For more details about the aforementioned topics, please see the [changelog](https://wazo-dev.atlassian.net/issues/?jql=project%3DWAZO%20AND%20fixVersion%3D23.13).
 

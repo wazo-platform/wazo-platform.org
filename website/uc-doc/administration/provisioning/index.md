@@ -5,7 +5,7 @@ title: Provisioning
 Wazo supports the auto-provisioning of a large number of telephony
 [devices](/uc-doc/ecosystem/supported_devices), including SIP phones, SIP ATAs, and even softphones.
 
-The auto-provisioning feature found in Wazo make it possible to provision, i.e. configure, a lots of
+The auto-provisioning feature found in Wazo makes it possible to provision, i.e. configure, a lot of
 telephony devices in an efficient and effortless way.
 
 ## How it works
@@ -15,7 +15,7 @@ Here's a simplified view of how auto-provisioning is supported on a typical SIP 
 1.  The phone is powered on
 2.  During its boot process, the phone sends a DHCP request to obtain its network configuration
 3.  A DHCP server replies with the phone network configuration + an HTTP URL
-4.  The phone use the provided URL to retrieve a common configuration file, a MAC-specific
+4.  The phone uses the provided URL to retrieve a common configuration file, a MAC-specific
     configuration file, a firmware image and some language files.
 
 Building on this, configuring one of the supported phone on Wazo is as simple as:

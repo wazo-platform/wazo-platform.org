@@ -125,7 +125,7 @@ all supported parameters and their default value.
 
 ### Basic ring group with user members
 
-**Preqrequisites**
+**Prerequisites**
 
 - two users have been created:
   - Users `alice` with uuid `123e4567-e89b-12d3-a456-426614174000`

@@ -2,8 +2,8 @@
 title: Remote directory
 ---
 
-If you have a phone provisioned with Wazo and its one of the supported ones, you'll be able to
-search in your Wazo directory and place call directly from your phone.
+If you have a phone provisioned with Wazo and it's one of the supported ones, you'll be able to
+search in your Wazo directory and place calls directly from your phone.
 
 See the list of [supported devices](/uc-doc/ecosystem/supported_devices) to know if a model supports
 the Wazo directory or not.

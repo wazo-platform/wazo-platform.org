@@ -25,7 +25,7 @@ wazo-confd](/images/uc-doc/system/wazo-confd/wazo-confd-plugin-architecture.png)
   - `ListResource` will handle creating a resource (`POST`) and searching through a list of
     available resources (`GET`). Generally used for root URLs
   - `ItemResource` handles fetching a single item (`GET`), updating (`PUT`) and deleting (`DELETE`).
-    Generally used for URLs that have an UUID.
+    Generally used for URLs that have a UUID.
 
 - `Service`: Class that handles business logic for a resource, such as what to do in order to get,
   create, update, or delete a resource. `Service` classes do not manipulate data directly. Instead,

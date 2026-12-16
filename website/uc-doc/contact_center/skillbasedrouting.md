@@ -197,7 +197,7 @@ the skill `english`:
 
 ```
   english > 0
-= <Substituing english with the agent value>
+= <Substituting english with the agent value>
   "undefined" > 0
 = <A comparison with "undefined" in at least one operand yields undefined>
   "undefined"
