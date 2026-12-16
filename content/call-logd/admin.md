@@ -20,6 +20,15 @@ generate calls using the `100,000` last unprocessed CEL entries:
 
     wazo-call-logs -c 100000
 
+If you know the period where call logs are missing, you can process only
+the unprocessed CEL entries of that period. For example, from December 1st
+to December 3rd 2026, included:
+
+    wazo-call-logs --start-date 2026-12-01 --end-date 2026-12-03
+
+Without `--end-date`, all the unprocessed CEL entries since the start date
+are processed.
+
 ## Regeneration of call logs
 
 Since call logs are based on CEL, they can be deleted and generated
