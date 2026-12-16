@@ -18,7 +18,7 @@ If you want to know more about Wazo Platform, we encourage you to discover [Fré
 
 To fulfill Wazo Platform's vision to bring a full-featured, open-source, cloud-native telecom solution for the communication industry, we knew that the C4 (Class 4) routing and SBC were essential for scaling, securing and load balancing the traffic to our B2BUA engines.
 
-Keeping in mind our microservice architecture, we also wanted to further strip down some of the Asterisk dependant functionalities and try to use different tools.
+Keeping in mind our microservice architecture, we also wanted to further strip down some of the Asterisk dependent functionalities and try to use different tools.
 
 <!-- truncate -->
 

@@ -203,7 +203,7 @@ about your 6731i with `status: not_configured`
 You can then dial from your Aastra 6731i the provisioning code associated with a line of one of your
 user. You will hear a prompt thanking you and your device should then reboot in the next few
 seconds. Once the device has rebooted, it will then be properly configured for your user to use it.
-And also, if you `GET /devices`, you'll see the device with with `status: configured`
+And also, if you `GET /devices`, you'll see the device with `status: configured`
 
 ## Resetting a Device
 

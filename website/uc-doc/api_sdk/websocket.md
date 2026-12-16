@@ -27,7 +27,7 @@ self-signed certificate, and web browsers will prevent connections from being su
 established for security reasons. On most web browsers, this can be circumvented by first visiting
 the `https://<wazo-ip>/` URL and adding a security exception.
 
-After a succesful connection and authentication to the service, the server will send the following
+After a successful connection and authentication to the service, the server will send the following
 message:
 
 ```json
@@ -70,8 +70,8 @@ The server will respond with:
 { "op": "start", "code": 0 }
 ```
 
-Once you have received this message, you will start to received events from the bus. All event will
-be surrounded by the following enveloppe:
+Once you have received this message, you will start to receive events from the bus. All events will
+be surrounded by the following envelope:
 
 ```json
 {"op": "event", "code": 0, "event": <original-event-payload>}
@@ -289,8 +289,8 @@ If the client send a message that the server doesn\'t understand, the server clo
 
 #### Server Messages
 
-The format of the messages sent by the server are all of the same format (until the server receives
-a `start` command):
+The messages sent by the server all have the same format (until the server receives a `start`
+command):
 
 ```json
 {"op": "<operation-name>", "code": <status-code>, "data": "<data>"}

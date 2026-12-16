@@ -591,7 +591,7 @@ exiting. What this means is that you might have lots of "possibly lost" memory e
 If you already know which modules is responsible for the memory leak/bug, you should explicitly
 unload it before terminating asterisk.
 
-Running asterisk under valgrind takes a lots of extra memory, so make sure you have enough RAM.
+Running asterisk under valgrind takes a lot of extra memory, so make sure you have enough RAM.
 
 ## External links {#external-links}
 

@@ -4,7 +4,7 @@ title: Jitsi
 
 [Jitsi](https://jitsi.org/) is an opensource softphone (previously SIP Communicator).
 
-Wazo now support Jitsi sofphones provisioning. Here are the steps to follow:
+Wazo now supports Jitsi softphones provisioning. Here are the steps to follow:
 
 ## Requirements
 

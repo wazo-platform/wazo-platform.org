@@ -47,7 +47,7 @@ A. The order in which we implement features is based on our client needs. Write
 
 ```
 Q. I want to use the Page() application to call many phones at the same time.
-A. Here a Page() example for a one way call (half-duplex):
+A. Here is a Page() example for a one way call (half-duplex):
 
 exten => 1000,1,Verbose(2, Paging to external cisco phone)
 same => n,Page(sccp/100/autoanswer&sccp/101/autoanswer,i,120 )
@@ -60,7 +60,7 @@ same => n,Page(sccp/100/autoanswer&sccp/101/autoanswer,di,120 )
 
 ## Network Configuration for 7920/7921
 
-Here's how to to configure a `hostapd` based AP on a Debian host so that both a 7920 and 7921 Wi-Fi
+Here's how to configure a `hostapd` based AP on a Debian host so that both a 7920 and 7921 Wi-Fi
 phone can connect to it.
 
 The 7920 is older than the 7921 and is pretty limited in its Wi-Fi functionality:

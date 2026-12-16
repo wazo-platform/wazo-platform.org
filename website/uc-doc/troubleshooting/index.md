@@ -7,7 +7,7 @@ The list of current bugs can be found on
 
 ## Transfers using DTMF
 
-When transfering a call using DTMF (\*1) you get an _invalid extension_ error when dialing the
+When transferring a call using DTMF (\*1) you get an _invalid extension_ error when dialing the
 extension.
 
 The workaround to this problem is to create a preprocess subroutine and assign it to the
@@ -36,7 +36,7 @@ this example) : if a fax is detected, receive it otherwise route the call normal
 
 **Note**: This workaround works only:
 
-- on incoming calls towards an User (and an User only),
+- on incoming calls towards a User (and a User only),
 - if the incoming trunk is a SIP trunk,
 - if the user has a voicemail which is activated and with the email field filled
 
@@ -54,7 +54,7 @@ Be aware that this workaround will probably not survive any upgrade.
    same  =   n,Set(FAXOPT(faxdetect)=yes) ; Activate dynamically fax detection
    same  =   n,Answer()
    same  =   n,Wait(4) ; You can change the number of seconds it will wait for fax (4 to 6 is good)
-   same  =   n,Set(FAXOPT(faxdetect)=no) ; If no fax was detected deactivate dyamically fax detection (needed if you want directmedia to work)
+   same  =   n,Set(FAXOPT(faxdetect)=no) ; If no fax was detected deactivate dynamically fax detection (needed if you want directmedia to work)
    same  =   n(return),Return()
 
    exten = fax,1,NoOp(Fax detected from ${CALLERID(num)} towards ${WAZO_DSTNUM} - will be sent upon reception to ${WAZO_USEREMAIL})
@@ -110,7 +110,7 @@ same  =   n,Hangup()
 This workaround only applies to queues with agent members; it won't work for queues with user
 members.
 
-Also, the subroutine prevent asterisk from calling an agent twice by hanguping the second call. In
+Also, the subroutine prevents asterisk from calling an agent twice by hanging up the second call. In
 the agent statistics, this will be shown as a non-answered call by the agent.
 
 ## PostgreSQL localization errors {#postgresql-localization-errors}

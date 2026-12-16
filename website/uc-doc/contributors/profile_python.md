@@ -86,7 +86,7 @@ information about it.
    coverage html --include='*wazo_calld*'
    ```
 
-   This will generate an `htlmcov` directory in the current directory.
+   This will generate an `htmlcov` directory in the current directory.
 
 5. Browse the coverage report.
 

@@ -7,7 +7,7 @@ slug: introducing-wazo
 status: published
 ---
 
-_French/Français: La [version française](#french) suit la version anglaise._
+_French/Français: La [version française](#version-française) suit la version anglaise._
 
 Hi everyone, long time no see!
 

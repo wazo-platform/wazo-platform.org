@@ -112,7 +112,7 @@ firstname,lastname,exten,context,line_protocol,voicemail_name,voicemail_number,v
 John,Doe,1000,ctx-<tenant slug>-internal-<UUID>,sip,Voicemail for John Doe,1000,ctx-<tenant slug>-internal-<UUID>
 ```
 
-The following exmple imports a user with both an internal and external phone number (e.g. incoming
+The following example imports a user with both an internal and external phone number (e.g. incoming
 call):
 
 ```csv

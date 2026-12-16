@@ -6,7 +6,7 @@ import CardList from '@site/src/components/Card/CardList';
 
 ## Wazo Micro-Services
 
-Documentations for the main services that make up Wazo Platform system.
+Documentation for the main services that make up Wazo Platform system.
 
 <CardList
   items={[

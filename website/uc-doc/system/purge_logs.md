@@ -20,8 +20,8 @@ The following features are impacted by wazo-purge-db:
 - [Call Logs](/uc-doc/administration/call_logs)
 - Call center statistics
 
-More technically, `wazo-purge-db` have a set of plugins, each plugin are responsible of certain type
-of record (usually a postgresql table).
+More technically, `wazo-purge-db` has a set of plugins, each plugin being responsible for a certain
+type of record (usually a postgresql table).
 
 The format of the following list is `plugin-name` (`associated table`) :
 

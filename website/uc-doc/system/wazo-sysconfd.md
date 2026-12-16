@@ -64,8 +64,8 @@ exchange_durable = true
 
   - `true`: when wazo-sysconfd receives a request to reload the dialplan for example, it will wait
     for the dialplan reload to complete before replying to the request.
-  - `false`: wazo-sysconfd reply to the request immediately.
+  - `false`: wazo-sysconfd replies to the request immediately.
 
-  Setting this option to `false` will speed up some operation (for example, editing a user from
+  Setting this option to `false` will speed up some operations (for example, editing a user from
   wazo-confd), but this means that there will be a small delay (up to a few seconds in the worst
-  case) between the time you create your user and the time you can dial successfully its extension.
+  case) between the time you create your user and the time you can successfully dial its extension.

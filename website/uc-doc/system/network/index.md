@@ -38,7 +38,7 @@ are applied at startup (i.e. each time the network interface goes up).
 
 **Note**: The above check is to ensure that the route will be applied only if the correct interface
 goes up. This check should contain the actual name of the interface (i.e. `eth0` or `eth0.2` or
-`eth1` or ...). Otherwise the route won't be set up in every cases.
+`eth1` or ...). Otherwise the route won't be set up in every case.
 
 ## Change interface MTU
 

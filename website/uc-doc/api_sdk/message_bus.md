@@ -832,14 +832,14 @@ Example:
 
 ```json
 {
-    "name": "users_forwards_busy_updated",
-    "required_acl": "events.config.users.a1223fe6-bff8-4fb6-a982-f9157dea5094.forwards.busy.updated",
-    "origin_uuid": "ca7f87e9-c2c8-5fad-ba1b-c3140ebb9be3",
-    "data": {
-        "user_uuid": "a1223fe6-bff8-4fb6-a982-f9157dea5094",
-        "enabled": true
-        "destination": "1234"
-    }
+  "name": "users_forwards_busy_updated",
+  "required_acl": "events.config.users.a1223fe6-bff8-4fb6-a982-f9157dea5094.forwards.busy.updated",
+  "origin_uuid": "ca7f87e9-c2c8-5fad-ba1b-c3140ebb9be3",
+  "data": {
+    "user_uuid": "a1223fe6-bff8-4fb6-a982-f9157dea5094",
+    "enabled": true,
+    "destination": "1234"
+  }
 }
 ```
 

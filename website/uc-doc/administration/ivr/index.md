@@ -22,8 +22,8 @@ using scripts, also named dialplan.
 
 ### Configuration File and Dialplan
 
-First step, you need to create a configuration file, that contain an asterisk context and your IVR
-dialpan. In our example, both (file and context) are named
+First step, you need to create a configuration file that contains an asterisk context and your IVR
+dialplan. In our example, both (file and context) are named
 `/etc/asterisk/extensions_extra.d/dp-ivr-example.conf`.
 
 Copy all these lines in the newly created configuration file (in our case, dp-ivr-example) :
@@ -51,7 +51,7 @@ same = n(start),Set(counter=$[${counter} + 1])
 same = n,NoOp(counter variable is now = ${counter})
 same = n,NoOp(waiting for 1 second before reading the message that indicate all choices)
 same = n,Wait(1)
-same = n,NoOp(play the message ivr-example-choices that contain all choices)
+same = n,NoOp(play the message ivr-example-choices that contains all choices)
 same = n,Background(${GV_DIRECTORY_SOUNDS}/ivr-example-choices)
 same = n,NoOp(waiting for DTMF during 5s)
 same = n,Waitexten(5)
@@ -79,7 +79,7 @@ exten = t,n,Goto(i,1)
 ;##### INVALID CHOICE #####
 exten = i,1,NoOp(if counter variable is 3 or more, then goto label "error")
 exten = i,n,GotoIf($[${counter}>=3]?error)
-exten = i,n,NoOp(pressed digit is invalid and less than 3 errors: the guide ivr-exemple-invalid-choice is now played)
+exten = i,n,NoOp(pressed digit is invalid and less than 3 errors: the guide ivr-example-invalid-choice is now played)
 exten = i,n,Playback(${GV_DIRECTORY_SOUNDS}/ivr-example-invalid-choice)
 exten = i,n,Goto(s,start)
 exten = i,n(error),Playback(${GV_DIRECTORY_SOUNDS}/ivr-example-error)
@@ -159,7 +159,7 @@ same = n(start),Set(counter=$[${counter} + 1])
 same = n,NoOp(counter variable is now = ${counter})
 same = n,NoOp(waiting for 1 second before reading the message that indicate all choices)
 same = n,Wait(1)
-same = n,NoOp(play the message ivr-example-choices that contain all choices)
+same = n,NoOp(play the message ivr-example-choices that contains all choices)
 same = n,Background(${GV_DIRECTORY_SOUNDS}/ivr-example-choices)
 same = n,NoOp(waiting for DTMF during 5s)
 same = n,Waitexten(5)
@@ -188,7 +188,7 @@ exten = t,n,Goto(i,1)
 ;##### INVALID CHOICE #####
 exten = i,1,NoOp(if counter variable is 3 or more, then goto label "error")
 exten = i,n,GotoIf($[${counter}>=3]?error)
-exten = i,n,NoOp(pressed digit is invalid and less than 3 errors: the guide ivr-exemple-invalid-choice is now played)
+exten = i,n,NoOp(pressed digit is invalid and less than 3 errors: the guide ivr-example-invalid-choice is now played)
 exten = i,n,Playback(${GV_DIRECTORY_SOUNDS}/ivr-example-invalid-choice)
 exten = i,n,Goto(s,start)
 exten = i,n(error),Playback(${GV_DIRECTORY_SOUNDS}/ivr-example-error)
@@ -210,7 +210,7 @@ same = n(start),Set(counter=$[${counter} + 1])
 same = n,NoOp(counter variable is now = ${counter})
 same = n,NoOp(waiting for 1 second before reading the message that indicate all choices)
 same = n,Wait(1)
-same = n,NoOp(play the message ivr-example-choices that contain all choices)
+same = n,NoOp(play the message ivr-example-choices that contains all choices)
 same = n,Background(${GV_DIRECTORY_SOUNDS}/ivr-example-submenu-choices)
 same = n,NoOp(waiting for DTMF during 5s)
 same = n,Waitexten(5)
@@ -236,7 +236,7 @@ exten = t,n,Goto(i,1)
 ;##### INVALID CHOICE #####
 exten = i,1,NoOp(if counter variable is 3 or more, then goto label "error")
 exten = i,n,GotoIf($[${counter}>=3]?error)
-exten = i,n,NoOp(pressed digit is invalid and less than 3 errors: the guide ivr-exemple-invalid-choice is now played)
+exten = i,n,NoOp(pressed digit is invalid and less than 3 errors: the guide ivr-example-invalid-choice is now played)
 exten = i,n,Playback(${GV_DIRECTORY_SOUNDS}/ivr-example-invalid-choice)
 exten = i,n,Goto(s,start)
 exten = i,n(error),Playback(${GV_DIRECTORY_SOUNDS}/ivr-example-error)

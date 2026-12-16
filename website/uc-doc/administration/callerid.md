@@ -50,7 +50,7 @@ The effects of making anonymous calls are as follows:
 This means that Wazo needs to be able to choose a number to set in the `P-Asserted-Identity` header
 for the feature to work.
 
-The prefered way to add a number to the `P-Asserted-Identity` header is to configure the caller ID
+The preferred way to add a number to the `P-Asserted-Identity` header is to configure the caller ID
 field in your outgoing call extension list. If the outgoing call uses multiple trunks it might not
 be possible to select a caller ID for the extensions.
 
@@ -61,7 +61,7 @@ Finally, the PJSIP `endpoint` options `send_pai` and `trust_id_outbound` can be 
 will send internal information to the provider for all calls made using that trunk instead of a
 public phone number.
 
-For more information conserning anonymous caller ID see the following links
+For more information concerning anonymous caller ID see the following links
 
 - https://www.asterisk.org/asterisk-call-party-privacy-and-header-presentation/
 - https://www.ietf.org/rfc/rfc3323.txt
@@ -112,9 +112,9 @@ For example:
 }
 ```
 
-**Note**: Most operators will not allow the user to send a caller ID they do not recongnize as
-valid. The number must either be a DID that has been bought from the same trunk provider the call is
-going through or another number that has been verified by that provider.
+**Note**: Most operators will not allow the user to send a caller ID they do not recognize as valid.
+The number must either be a DID that has been bought from the same trunk provider the call is going
+through or another number that has been verified by that provider.
 
 ### Default Caller ID selection {#default-caller-id}
 

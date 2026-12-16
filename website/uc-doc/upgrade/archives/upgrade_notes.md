@@ -20,7 +20,7 @@ title: Archived Upgrade Notes
   `/etc/nginx/sites-available/wazo.dpkg-old`.
 
 - If you installed Wazo Platform before 21.01, you will have an error about an invalid signature.
-  See the [troubleshooting](/uc-doc/upgrade#invalid-signature-before-2201-only) section for the fix.
+  See the [troubleshooting](/uc-doc/upgrade#invalid-signature-before-2306-only) section for the fix.
 
 Consult the
 [21.16 Tickets](https://wazo-dev.atlassian.net/issues/?jql=project%3DWAZO%20AND%20fixVersion%3D21.16)
@@ -416,9 +416,9 @@ for more information.
 
 ### 20.03 {#20-03}
 
-- The email template in wazo-auth now use the incoming HTTP request host and port to fill the
+- The email template in wazo-auth now uses the incoming HTTP request host and port to fill the
   template instead of the service discovery configuration. If you have a customized template that
-  inconditionally uses the port it should be modified for cases where the port is not used.
+  unconditionally uses the port it should be modified for cases where the port is not used.
 - The `xivo-aastra-2.6.0.2019` phone provisioning plugin has been removed. The decision was made
   after it was discovered that the firmware was nowhere to be found. If you still want to use it, it
   is in the `archive` phone plugin repository.

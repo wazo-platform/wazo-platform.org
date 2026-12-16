@@ -22,7 +22,7 @@ Here is a short review of the Wazo Platform 24.08 release.
 
 ## Technical
 
-- **Parking Lots**: Improve parking lots API to facilitate usage (ex: add events, add informations, etc.)
+- **Parking Lots**: Improve parking lots API to facilitate usage (ex: add events, add information, etc.)
 
 ## Ongoing Features
 

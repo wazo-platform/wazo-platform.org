@@ -181,7 +181,7 @@ Currently supported services:
 - `enablednd`: Enable "Do not disturb" mode
 - `pickup`: Group Interception
 - `directoryaccess`: Directory access
-- `fwdundoall`: Disable all forwaring
+- `fwdundoall`: Disable all forwarding
 - `enablevm`: Enable Voicemail
 - `vmusermsg`: Consult the Voicemail
 - `vmuserpurge`: Delete messages from voicemail

@@ -1,5 +1,5 @@
 ---
-title: Kamailio developpers meeting 2019 - kemi framework
+title: Kamailio developers meeting 2019 - kemi framework
 date: 2019-12-06
 authors: mwolff
 category: kamailio
@@ -8,7 +8,7 @@ slug: kamailio-developpers-meeting-2019-kemi
 status: published
 ---
 
-![kamailio developpers event 2019](../static/images/blog/kamailio-dev-meeting-2019/kamailio_dev_event_2019.jpeg)
+![kamailio developers event 2019](../static/images/blog/kamailio-dev-meeting-2019/kamailio_dev_event_2019.jpeg)
 
 During 2 days, the [Kamailio](https://www.kamailio.org) developers (The well-known SIP proxy) met in Dusserdolf in the wonderful places of SipgateDE.
 
@@ -31,7 +31,7 @@ The performance of the framework is undeniable. The tests accomplished on imppor
 
 Finally, there is an advantage for using KEMI in production : the update of the code done with KEMI does not require a restart or reload of the Kamailio engine. This allows a transparent update during production production without downtime.
 
-Personally, I see a last advantage in the organization of the files bringing a better readability. The native code is particularly unreadable (even if Daniel developped plugins of syntax colouring for Vim, VSCode and Atom!)
+Personally, I see a last advantage in the organization of the files bringing a better readability. The native code is particularly unreadable (even if Daniel developed plugins of syntax colouring for Vim, VSCode and Atom!)
 
 KEMI allows Kamailio to enter in a new dimension, more productive, more maintainable and stretchier.
 

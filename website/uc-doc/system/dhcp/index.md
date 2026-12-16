@@ -118,7 +118,7 @@ cp /etc/dhcp/dhcpd_subnet.conf /etc/dhcp/dhcpd_sites/dhcpd_siteXXX.conf
 cp /etc/dhcp/dhcpd_subnet.conf /etc/dhcp/dhcpd_sites/dhcpd_lanDATA.conf
 ```
 
-**Note**: In this case we'll create 2 files for 2 differents subnets. You can change the name of the
+**Note**: In this case we'll create 2 files for 2 different subnets. You can change the name of the
 files, and create as many files as you want in the folder `/etc/dhcp/dhcpd_sites/`. Just adapt this
 procedure by changing the name of the file in the different links.
 
@@ -178,7 +178,7 @@ pool {
   ```
 
 **Warning**: Wazo only answers to DHCP requests from
-[supported devices](/uc-doc/administration/security#devices). In case of you need to address other
+[supported devices](/uc-doc/administration/security#devices). In case you need to address other
 equipment, use the option _allow unknown-clients;_ in the `/etc/dhcp/dhcpd_sites/` files.
 
 At this point, you can apply the changes of the DHCP server with the command:

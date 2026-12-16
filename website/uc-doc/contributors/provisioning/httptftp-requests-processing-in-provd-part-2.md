@@ -63,27 +63,27 @@ retriever" would be needed (and some part of provd would be a lot simpler also).
 reality is more complex. Some phones are only doing TFTP requests, which means no User-Agent header
 and little information to extract for some requests, sometimes only the IP address. This is where
 the "ip device retriever" comes in handy. It's usually able to find the right device by only using
-the IP address. This is possible because provd always try to maintain the most up-to-date info about
-IP address used by devices.
+the IP address. This is possible because provd always tries to maintain the most up-to-date info
+about IP addresses used by devices.
 
-That said, for some devices, there is some scenarios where the system just isn't powerful enough:
+That said, for some devices, there are some scenarios where the system just isn't powerful enough:
 
 - you power on a new Linksys/Cisco SPA3102, which is given the 192.168.1.101 IP address by the DHCP
   server
-- the phone then ask the /spa3102.cfg file via TFTP
+- the phone then asks for the /spa3102.cfg file via TFTP
 - provd knows the request came from a Linksys SPA3102 with the 192.168.1.101 IP address, but doesn't
   know the MAC address. No worry, it still adds it to the device database.
-- the phone then ask the /001122334477.xml file, still via TFTP.
+- the phone then asks for the /001122334477.xml file, still via TFTP.
 - provd is able to retrieve the device by using the IP address, and now knows that the device behind
   the request has the MAC 00:11:22:33:44:77
 - the phone is unplugged from the network
 - a couple of days later, the phone is power on again. This time, the DHCP server gives it the
   192.168.1.102 IP address
-- the phone then ask the /spa3102.cfg file via TFTP
-- the only information that can used to retrieve the device is the IP address. That said, no device
-  in the device database use this IP address. provd will then create a new device, believing its a
-  new device.
-- the phone then ask the /001122334477.xml file
+- the phone then asks for the /spa3102.cfg file via TFTP
+- the only information that can be used to retrieve the device is the IP address. That said, no
+  device in the device database uses this IP address. provd will then create a new device, believing
+  it's a new device.
+- the phone then asks for the /001122334477.xml file
 - provd is then able to retrieve the first device by using the MAC address. It then updates the IP
   address information of this device. Unfortunately, the previous step created a device in the
   database for nothing.

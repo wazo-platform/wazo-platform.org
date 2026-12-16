@@ -16,7 +16,7 @@ additional APIs and maintenance workflows must be considered.
 
 As a summary, provisioning a new phonebook directory would follow these general steps:
 
-1. [Creating the phonebook entity](#creating-and-initializing-phonebooks)
+1. [Creating the phonebook entity](#creating-phonebooks)
 2. Filling the new phonebook with contact entries()
 3. Creating a phonebook _source_ entity pointing to the underlying phonebook created at step 1
 4. Updating the directory profile with the new phonebook source
@@ -47,7 +47,7 @@ curl -XPOST -H "Wazo-Tenant: $tenant_uuid" -H "X-Auth-Token: $auth_token" https:
 }'
 ```
 
-A succesful outcome would result in a response similar to this:
+A successful outcome would result in a response similar to this:
 
 ```
 HTTP/1.1 201 OK
@@ -137,9 +137,9 @@ HTTP/1.1 201 Created
 
 This creates a phonebook source pointing to a phonebook with uuid
 `6818c114-beed-432c-81dd-16b2998823d4`, previously created through the `/phonebooks` API (see
-[above](#creating-and-initializing-phonebooks)). This phonebook example is expected to contain
-contacts with fields "number", "mobile", "extension", "number_other", "firstname", "lastname" and
-"email". The actual fields of the contacts depends only what is provided when
+[above](#creating-phonebooks)). This phonebook example is expected to contain contacts with fields
+"number", "mobile", "extension", "number_other", "firstname", "lastname" and "email". The actual
+fields of the contacts depends only what is provided when
 [creating or importing contacts](#initializing-phonebooks-with-contacts).
 
 See [general documentation](/uc-doc/administration/contact_directories) for more details on the
@@ -251,8 +251,8 @@ and would normally result in a json response similar to the following:
 }
 ```
 
-Using the uuid of the relevant phonebook souce, here `3e9e087c-8956-44a5-a532-64bef499c39c`,
-fetching the contacts of that souce would look like
+Using the uuid of the relevant phonebook source, here `3e9e087c-8956-44a5-a532-64bef499c39c`,
+fetching the contacts of that source would look like
 
 ```bash
 curl -H "Wazo-Tenant: $tenant_uuid" -H "X-Auth-Token: $auth_token" https://my-stack-host/api/dird/0.1/backends/phonebook/sources/3e9e087c-8956-44a5-a532-64bef499c39c/contacts
