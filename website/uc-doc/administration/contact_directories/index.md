@@ -105,28 +105,28 @@ like such:
 
 ```json
 {
-    "auth": {
-        "host": "localhost",
-        "port": 9497,
-        "prefix": None,
-        "https": False,
-        "key_file": "/var/lib/wazo-auth-keys/wazo-dird-wazo-backend-key.yml",
-        "version": "0.1",
-    },
-    "confd": {
-        "host": "localhost",
-        "port": 9486,
-        "prefix": None,
-        "https": False,
-        "version": "1.1",
-    },
-    "format_columns": {
-        "phone": "{exten}",
-        "name": "{firstname} {lastname}",
-        "reverse": "{firstname} {lastname}",
-    },
-    "searched_columns": ["firstname", "lastname", "exten"],
-    "first_matched_columns": ["exten", "mobile_phone_number"],
+  "auth": {
+    "host": "localhost",
+    "port": 9497,
+    "prefix": null,
+    "https": false,
+    "key_file": "/var/lib/wazo-auth-keys/wazo-dird-wazo-backend-key.yml",
+    "version": "0.1"
+  },
+  "confd": {
+    "host": "localhost",
+    "port": 9486,
+    "prefix": null,
+    "https": false,
+    "version": "1.1"
+  },
+  "format_columns": {
+    "phone": "{exten}",
+    "name": "{firstname} {lastname}",
+    "reverse": "{firstname} {lastname}"
+  },
+  "searched_columns": ["firstname", "lastname", "exten"],
+  "first_matched_columns": ["exten", "mobile_phone_number"]
 }
 ```
 

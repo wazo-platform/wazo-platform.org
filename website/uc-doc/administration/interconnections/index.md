@@ -173,13 +173,13 @@ When the caller's caller ID is not usable to the called party, the outgoing call
 fixed to a given value that is more useful to the outside world. Giving the public number here might
 be a good idea.
 
-`PUT /outcalls/{outcall_id}/extensions/{extension_id} {"caller_id": ""XIVO" <555>"}`
+`PUT /outcalls/{outcall_id}/extensions/{extension_id} {"caller_id": "\"XIVO\" <555>"}`
 
 A user can also have a forced caller ID for outgoing calls. This can be useful for someone who has
 his own public number. This option can be set by user. The `outgoing_caller_id` option must be set
 to the caller ID. The user can also set his `outgoing_caller_id` to `anonymous`.
 
-`PUT /users/{user_uuid} {"outgoing_caller_id": ""Bob" <555>"}`
+`PUT /users/{user_uuid} {"outgoing_caller_id": "\"Bob\" <555>"}`
 
 The order of precedence when setting the caller ID in multiple place is the following.
 
