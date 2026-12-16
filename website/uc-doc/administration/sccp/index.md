@@ -16,9 +16,9 @@ At this point you should have a fully functional DHCP server that provides IP ad
 phones. Depending on what type of CISCO phone you have, you need to install the plugin sccp-legacy,
 sccp-9.4 or both.
 
-**Note**: Please refer to the
-[Provisioning page](/uc-doc/ecosystem/supported_devices#cisco-provisioning) for more information on
-how to install CISCO firmware.
+**Note**: Please refer to
+[Installing `provd` Plugins](/uc-doc/administration/provisioning/basic_configuration#installing-provd-plugins)
+for more information on how to install a plugin.
 
 Once your plugin is installed, you'll be able to edit which firmware versions and locales you need.
 If you are unsure, you can choose all without any problem.

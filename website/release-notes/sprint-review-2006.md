@@ -36,11 +36,11 @@ See you at the next sprint review!
 ## Resources
 
 - [Install Wazo Platform](/uc-doc/installation)
-- [Upgrade Wazo and Wazo Platform](/uc-doc/upgrade/). Be sure to read the [breaking changes](/uc-doc/upgrade/upgrade_notes#20-06)
+- [Upgrade Wazo and Wazo Platform](/uc-doc/upgrade/). Be sure to read the [breaking changes](/uc-doc/upgrade/archives/upgrade_notes#20-06)
 
 Sources:
 
-- [Upgrade notes](/uc-doc/upgrade/upgrade_notes#20-06)
+- [Upgrade notes](/uc-doc/upgrade/archives/upgrade_notes#20-06)
 - [Wazo Platform 20.06 Changelog](https://wazo-dev.atlassian.net/issues/?jql=project%3DWAZO%20AND%20fixVersion%3D20.06)
 
 ## Discussion

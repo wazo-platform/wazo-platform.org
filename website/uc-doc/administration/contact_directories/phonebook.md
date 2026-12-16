@@ -16,7 +16,7 @@ additional APIs and maintenance workflows must be considered.
 
 As a summary, provisioning a new phonebook directory would follow these general steps:
 
-1. [Creating the phonebook entity](#creating-and-initializing-phonebooks)
+1. [Creating the phonebook entity](#creating-phonebooks)
 2. Filling the new phonebook with contact entries()
 3. Creating a phonebook _source_ entity pointing to the underlying phonebook created at step 1
 4. Updating the directory profile with the new phonebook source
@@ -137,9 +137,9 @@ HTTP/1.1 201 Created
 
 This creates a phonebook source pointing to a phonebook with uuid
 `6818c114-beed-432c-81dd-16b2998823d4`, previously created through the `/phonebooks` API (see
-[above](#creating-and-initializing-phonebooks)). This phonebook example is expected to contain
-contacts with fields "number", "mobile", "extension", "number_other", "firstname", "lastname" and
-"email". The actual fields of the contacts depends only what is provided when
+[above](#creating-phonebooks)). This phonebook example is expected to contain contacts with fields
+"number", "mobile", "extension", "number_other", "firstname", "lastname" and "email". The actual
+fields of the contacts depends only what is provided when
 [creating or importing contacts](#initializing-phonebooks-with-contacts).
 
 See [general documentation](/uc-doc/administration/contact_directories) for more details on the

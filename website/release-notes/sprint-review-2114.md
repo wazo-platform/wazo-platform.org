@@ -35,11 +35,11 @@ See you at the next sprint review!
 
 - [Install Wazo Platform](https://wazo-platform.org/use-cases)
 - [Upgrade Wazo and Wazo Platform](/uc-doc/upgrade/). Be sure to read the
-  [breaking changes](/uc-doc/upgrade/upgrade_notes#21-14)
+  [breaking changes](/uc-doc/upgrade/archives/upgrade_notes#21-14)
 
 Sources:
 
-- [Upgrade notes](/uc-doc/upgrade/upgrade_notes#21-14)
+- [Upgrade notes](/uc-doc/upgrade/archives/upgrade_notes#21-14)
 - [Wazo Platform 21.14 Changelog](https://wazo-dev.atlassian.net/issues/?jql=project%3DWAZO%20AND%20fixVersion%3D21.14)
 
 ## Discussion
