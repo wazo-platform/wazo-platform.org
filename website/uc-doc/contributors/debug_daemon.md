@@ -22,10 +22,11 @@ systemctl stop monit.service
 ## wazo-confgend {#wazo-confgend}
 
 ```shell
-twistd3 -no -u wazo-confgend -g wazo-confgend --python=/usr/bin/wazo-confgend --logger wazo_confgend.bin.daemon.twistd_logs
+wazo-confgend
 ```
 
-No debug mode in wazo-confgend.
+wazo-confgend has no command line options, not even `-h`. To activate debug mode, use the
+configuration file.
 
 ## wazo-provd {#wazo-provd}
 
