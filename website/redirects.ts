@@ -79,6 +79,10 @@ const REDIRECTS: Options['redirects'] = [
     to: '/uc-doc/upgrade/archives/migrate_i386_to_amd64',
   },
   {
+    from: '/uc-doc/contributors/profile_python',
+    to: '/uc-doc/contributors/debug_daemon',
+  },
+  {
     from: '/contribute',
     to: '/docs/contribute',
   },

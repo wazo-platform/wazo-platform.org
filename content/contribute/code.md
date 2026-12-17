@@ -104,12 +104,10 @@ The installation instructions for wdk are contained in its
 [README](https://github.com/wazo-platform/wazo-sdk/blob/master/README.md) as
 well as its usage instructions.
 
-## Debugging and profiling
+## Debugging
 
 To debug Asterisk follow [this guide](/uc-doc/contributors/debug_asterisk). To
 debug daemons follow [this guide](/uc-doc/contributors/debug_daemon).
-
-To profile python code follow [this guide](/uc-doc/contributors/profile_python).
 
 # Contributing your code
 
