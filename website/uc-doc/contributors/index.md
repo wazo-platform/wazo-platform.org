@@ -19,7 +19,6 @@ import CardList from '@site/src/components/Card/CardList';
     { text: 'Guidelines', href: '/uc-doc/contributors/guidelines' },
     { text: 'Network', href: '/uc-doc/contributors/network' },
     { text: 'Plugins', href: '/uc-doc/contributors/plugins' },
-    { text: 'Profile Python', href: '/uc-doc/contributors/profile_python' },
     { text: 'Style Guide', href: '/uc-doc/contributors/style_guide' },
     { text: 'Translate', href: '/uc-doc/contributors/translate' },
   ]}
