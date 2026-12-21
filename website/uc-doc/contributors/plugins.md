@@ -159,8 +159,15 @@ Version `1` adds support for the postrm instruction in the rules file.
 - uninstall: The `uninstall` command is used before the debian package is removed. It will be used
   as the
   [prerm of the generated debian package](https://www.debian.org/doc/manuals/maint-guide/dother.en.html#maintscripts).
-- postrm (added in version 1): The `postrm` command is used at the end of the debian package
-  removal. It will be used as the postrm of the generated debian package.
+  A failure is logged, and the removal continues.
+- postrm (added in version 1): The `postrm` command is used at the end of the debian package removal
+  (`postrm remove`). It will be used as the postrm of the generated debian package. It runs from a
+  copy of the rules file, because the package files are already removed. It is not called when the
+  package is purged. A failure is logged, and the removal continues.
+
+dpkg removes only the files that the `package` command copies into `${pkgdir}`. The `uninstall` and
+`postrm` commands must remove the other files of the plugin, for example the files that the
+`install` command creates.
 
 ## Dependencies {#dependencies}
 
