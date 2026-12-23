@@ -341,3 +341,29 @@ register contact numbers in all directories of a wazo stack.
 
 See also [Caller ID](/uc-doc/administration/callerid) for more information relative to caller id
 handling in the wazo platform.
+
+## HTTP caching
+
+The `rest_api.cache_control` option sets, for each resource, how many seconds a client can keep a
+response in its cache. wazo-dird adds
+[`Cache-Control`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control)`: private, max-age=<seconds>`
+and
+[`Vary`](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Vary)`: X-Auth-Token, Wazo-Tenant`
+to the successful `GET` and `HEAD` responses of that resource.
+
+The default is:
+
+```yaml
+rest_api:
+  cache_control:
+    profile_sources: 60 # GET /0.1/directories/<profile>/sources
+```
+
+To change a value, add a file in `/etc/wazo-dird/conf.d/`, then restart wazo-dird. A value is one
+of:
+
+- a number of seconds;
+- `0`: the response expires immediately;
+- `null`: wazo-dird does not add the headers.
+
+wazo-dird sends no `ETag`. Thus, after a change, a client can use its old copy until it expires.
